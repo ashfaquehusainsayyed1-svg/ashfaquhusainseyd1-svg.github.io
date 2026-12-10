@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy - ClearKit</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#8a8a8a}
+.topbar{background:#1a1a1a;color:#fff;display:flex;align-items:center;gap:18px;padding:12px 14px;position:sticky;top:0;z-index:10}
+.topbar .url{flex:1;text-align:center;font-size:19px}
+.topbar span{font-size:22px;cursor:pointer}
+.viewer{padding:14px 10px;display:flex;flex-direction:column;gap:12px}
+.page{background:#fff;padding:36px 28px;box-shadow:0 2px 6px rgba(0,0,0,.3)}
+h1{font-size:16px;text-align:center;line-height:1.5;margin-bottom:14px}
+h2{font-size:13px;margin:22px 0 8px}
+h3{font-size:12.5px;margin:16px 0 6px}
+p,li{font-size:13px;line-height:1.7;text-align:left;color:#111;margin-bottom:8px;word-break:break-word;overflow-wrap:break-word}
+ul{padding-left:18px;margin-bottom:10px}
+b{font-size:12.5px}
+.center{text-align:center;font-size:12px;color:#333;line-height:1.7;margin-bottom:14px}
+.bottombar{background:#1a1a1a;color:#fff;display:flex;justify-content:space-around;padding:13px 0;position:sticky;bottom:0;font-size:22px}
+a{color:#0b57d0;word-break:break-all}
+</style>
+</head>
+<body>
+
+<div class="topbar"><span>✕</span><span>✓</span><div class="url">ClearKit</div><span>↗</span><span>⋮</span></div>
+
+<div class="viewer">
+<div class="page">
+
+<h1>Privacy Policy</h1>
+<p class="center">Effective Date: December 10, 2026<br>App Name: ClearKit (com.ashfaque.clearkit)<br>Developer / Support Contact: helpclearkit@gmail.com<br>Privacy Contact: helpclearkit@gmail.com<br>Legal Contact: helpclearkit@gmail.com</p>
+
+<h2>1. Overview</h2>
+<p>ClearKit is an on-device video enhancement Android application. Your videos are processed locally on your device. The developer of ClearKit does not operate user accounts, does not collect personal registration details, and does not upload your videos to developer-controlled servers.</p>
+
+<h2>2. Information Processed on Your Device</h2>
+<h3>2.1 Videos and Output Files</h3>
+<ul>
+<li><b>Local Video Processing:</b> When you select a video using the Android Photo Picker, ClearKit reads the video locally on your device to analyze visual quality, apply enhancement filters and AI upscaling, and save or export the enhanced MP4 file.</li>
+<li><b>No Server Uploads:</b> Neither your original videos nor your enhanced output videos are uploaded to developer servers or shared with third parties by ClearKit.</li>
+<li><b>Temporary and Saved Files:</b> Temporary job files, probe files, and optimized model cache files are stored inside ClearKit's private app storage during processing. Saved outputs are stored either in Movies/ClearKit via Android MediaStore (Android 10 and above) or at the location you choose using the Android Storage Access Framework.</li>
+</ul>
+<h3>2.2 Local App Preferences and Hardware Cache</h3>
+<p>ClearKit stores minimal operational state locally on your device using Android SharedPreferences (with Android system cloud backup disabled via allowBackup="false"):</p>
+<ul>
+<li><b>Session State (luminasr_session_state):</b> Stores your last selected enhancement preset (HD, HD+, FHD, or 2K), temporary progress status while an enhancement job is active, and an interruption notice if the system stops a long-running background job. It does not persist your selected video URI across app restarts.</li>
+<li><b>Hardware Benchmark Cache (clearkit_adaptive_hw_cache):</b> Stores device hardware probe details (such as Android build fingerprint, CPU core counts, supported GPU/NPU/CPU backends, benchmark timings, app version code, and model signature) locally so ClearKit does not need to re-benchmark your hardware on every launch. This data remains strictly on your device.</li>
+</ul>
+
+<h2>3. Data Collected Automatically by Third-Party Advertising &amp; Consent SDKs</h2>
+<p>ClearKit uses Google AdMob (Google Mobile Ads SDK) and the Google User Messaging Platform (UMP) SDK to manage privacy consent and display advertisements. ClearKit does not include third-party analytics or crash-reporting SDKs.</p>
+<p>When you use ClearKit with an internet connection and advertising is permitted under your consent settings, Google Mobile Ads and UMP may automatically process:</p>
+<ul>
+<li><b>Device and Advertising Identifiers:</b> Android Advertising ID (AD_ID) and App Set ID, subject to your consent choices and Android system ad settings.</li>
+<li><b>IP Address and Coarse Location:</b> Derived from your network connection for ad delivery, fraud prevention, regional consent determination, and general geolocation.</li>
+<li><b>Ad Interaction and Diagnostic Information:</b> Ad impressions, taps, rewarded ad completion signals, SDK performance metrics, and technical diagnostics collected by Google.</li>
+<li><b>Consent Status:</b> Your privacy consent selections stored locally by the Google UMP SDK.</li>
+</ul>
+<p><b>Note on Offline Use:</b> Standard HD (720p) enhancement works offline. If your device is offline or ad consent has not been granted, ClearKit does not initialize or request ads from Google AdMob.</p>
+<p><b>Privacy Sandbox Opt-Out:</b> ClearKit explicitly removes Privacy Sandbox AdServices permissions (ACCESS_ADSERVICES_ATTRIBUTION, ACCESS_ADSERVICES_AD_ID, and ACCESS_ADSERVICES_TOPICS) from its Android manifest.</p>
+
+</div>
+<div class="page">
+
+<h2>4. How Information Is Used</h2>
+<ul>
+<li><b>On-Device Data:</b> Used solely to enhance your selected videos, display progress notifications, avoid repetitive hardware benchmarking, and save outputs where you request.</li>
+<li><b>Google AdMob &amp; UMP Data:</b> Used solely to obtain and record legally required consent, display Banner, Rewarded, and Interstitial advertisements, verify rewarded ad completion before unlocking optional HD+, FHD, or 2K presets, and prevent ad fraud.</li>
+</ul>
+
+<h2>5. Advertising Formats and Consent (Google UMP)</h2>
+<ul>
+<li><b>Banner Ads:</b> Displayed on the Home screen when online and consent permits.</li>
+<li><b>Rewarded Ads (Optional Opt-In):</b> HD (720p) is free and works offline without ads. Higher presets (HD+, FHD, and 2K) may be unlocked per video session by choosing to watch a Rewarded Ad.</li>
+<li><b>Interstitial Ads:</b> ClearKit never blocks saving or exporting behind an ad wall. An optional, frequency-capped Interstitial Ad (minimum 3-minute cooldown across full-screen ads) may appear only after you have saved or exported an enhanced video and tapped New Video on the Result screen.</li>
+<li><b>Managing Consent:</b> Users in applicable regions (such as the EEA, UK, or Switzerland) are presented with a Google UMP consent dialog on first use and may update or withdraw consent anytime via About → Ad Privacy Choices inside the app (when applicable in your region).</li>
+</ul>
+
+<h2>6. Third-Party Services and Data Sharing</h2>
+<p>ClearKit does not sell your personal information. Third-party data processing occurs only through:</p>
+<ul>
+<li><b>Google AdMob &amp; Google User Messaging Platform (Google LLC):</b> Processes advertising, consent, and diagnostic data as described above. Please review Google's Privacy Policy and Advertising terms at: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a> and <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a></li>
+<li><b>External Web Links:</b> Tapping Privacy Policy, Terms &amp; Conditions, or Open Source Licenses in the About screen opens the corresponding web page in your device's browser.</li>
+</ul>
+
+<h2>7. App Permissions Used</h2>
+<p>ClearKit follows least-privilege access and uses zero storage permissions for picking videos:</p>
+<ul>
+<li><b>Internet &amp; Network State (INTERNET, ACCESS_NETWORK_STATE):</b> Used for Google UMP consent checks, loading AdMob ads, and opening legal pages.</li>
+<li><b>Foreground Service &amp; Wake Lock (FOREGROUND_SERVICE, FOREGROUND_SERVICE_MEDIA_PROCESSING, FOREGROUND_SERVICE_DATA_SYNC, WAKE_LOCK):</b> Keeps video enhancement running reliably in the background if you minimize the app or turn off the screen.</li>
+<li><b>Notifications (POST_NOTIFICATIONS, Android 13+):</b> Optional runtime permission used to show active enhancement progress, completion, or cancellation alerts.</li>
+</ul>
+<p>ClearKit does not request access to your Camera, Microphone, Location, Contacts, or broad Storage/Media permissions (READ_MEDIA_VIDEO, READ_EXTERNAL_STORAGE, WRITE_EXTERNAL_STORAGE).</p>
+
+<h2>8. Data Retention and Security</h2>
+<ul>
+<li><b>Developer Retention:</b> Because the developer does not collect or store your videos or personal records on external servers, the developer retains no personal user files.</li>
+<li><b>Local Retention:</b> Cached processing files, output files inside app storage, and local SharedPreferences remain on your device until cleared by the app, cleared via Android system App Info, or removed when you uninstall ClearKit.</li>
+<li><b>Security:</b> Video processing happens locally in memory and app-private directories. Network communications with Google UMP and Google Mobile Ads use Google's encrypted SDK transport channels (HTTPS). No method of electronic transmission or local storage is 100% immune to risk.</li>
+</ul>
+
+<h2>9. Children's Privacy</h2>
+<p>ClearKit is intended for a general audience aged 13 and older and is not directed to children under 13 (or the applicable minimum age of digital consent in your jurisdiction). Google UMP is configured with tagForUnderAgeOfConsent(false). ClearKit does not knowingly collect personal information from children. If you believe a child has provided personal information via third-party advertising services, please contact us at helpclearkit@gmail.com.</p>
+
+<h2>10. Your Privacy Rights and Choices</h2>
+<p>Depending on your location (including under GDPR, UK GDPR, or US state privacy laws), you may have rights to access, delete, restrict, or object to certain data processing and to withdraw consent:</p>
+<ul>
+<li><b>Ad Consent Controls:</b> Use About → Ad Privacy Choices inside ClearKit (when available in your region) to review or change your advertising consent.</li>
+<li><b>Android Advertising ID Controls:</b> Open Android Settings → Google → Ads (or Privacy → Ads) to reset or delete your Advertising ID or opt out of ad personalization.</li>
+<li><b>Clear Local App Data:</b> You can delete all local ClearKit cache and preferences anytime through Android Settings → Apps → ClearKit → Storage → Clear data / Clear cache, or by uninstalling the app.</li>
+<li><b>Privacy Inquiries:</b> Contact helpclearkit@gmail.com for any privacy questions or requests.</li>
+</ul>
+
+<h2>11. Changes to This Privacy Policy</h2>
+<p>This Privacy Policy may be updated to reflect app changes or legal requirements. Any updated version will be posted on this page with an updated Effective Date.</p>
+
+<p style="text-align:center;margin-top:24px">END OF PRIVACY POLICY</p>
+
+</div>
+</div>
+
+<div class="bottombar"><span>☰</span><span>○</span><span>‹</span></div>
+
+</body>
+  </html>
